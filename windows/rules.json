@@ -1,0 +1,13 @@
+﻿{
+    "rules":  [
+                  {
+                      "name":  "示例：Claude for Chrome - Allow this action",
+                      "enabled":  false,
+                      "window":  "Claude for Chrome",
+                      "process":  "chrome",
+                      "text":  "",
+                      "button":  "Allow this action",
+                      "count":  0
+                  }
+              ]
+}
