@@ -1,0 +1,8 @@
+# 运行时产生的个人数据
+clicks.log
+# Mac 编译产物
+mac/build/
+# 打包产物
+dist/
+.DS_Store
+Thumbs.db

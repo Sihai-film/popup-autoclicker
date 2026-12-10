@@ -132,7 +132,7 @@ Mac 版首次运行同样自带那条**停用状态**的示例规则（Chrome �
 
 ```bash
 cd mac
-./build.sh
+bash build.sh
 ```
 
 产物在 `mac/build/弹窗自动点击.app` 和 `mac/build/PopupClicker-mac.zip`。
